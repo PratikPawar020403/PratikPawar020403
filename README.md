@@ -33,7 +33,7 @@ I find problems worth solving, imagine things that should exist, and use AI as m
 | :---: | :---: | :---: | :---: |
 | [Ani-Realm](https://github.com/PratikPawar020403/ani-realm) | [Voice Detection](https://github.com/PratikPawar020403/voice_detection) | [Legal-Sakha](https://github.com/PratikPawar020403/Legal-Sakha) | [Cyber-Surkhsha](https://github.com/PratikPawar020403/cyber-surkhsha) |
 | [Vibe Designs](https://github.com/PratikPawar020403/vibe-designs) | [CardioInsight](https://github.com/PratikPawar020403/cardioinsight) | [Automation Workflows](https://github.com/PratikPawar020403/automation-workflows) | [Keylog](https://github.com/PratikPawar020403/keylog) |
-| [FitFocus](https://github.com/PratikPawar020403/FitFocus) | [PotholeSahayak](https://github.com/PratikPawar020403/PotholeSahayak) | MetaNova · Coming soon | [Privacy-Guard](https://github.com/PratikPawar020403/Privacy-Guard) |
+| [FitFocus](https://github.com/PratikPawar020403/FitFocus) | [PotholeSahayak](https://github.com/PratikPawar020403/PotholeSahayak) | MetaNova | [Privacy-Guard](https://github.com/PratikPawar020403/Privacy-Guard) |
 
 ---
 
